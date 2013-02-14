@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.4
+Added photoshop support to the default hook.
+
+*Details:*
+psd files will now launch photoshop within the photoshop engine if the photoshop launcher is available.
+
 # v0.1.3
 Minor modifications to manifest constraints.
 
@@ -17,6 +23,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
