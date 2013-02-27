@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.5
+Added support for additional file formats in default hook. Added support for launching apps from a version record.
+
+*Details:*
+* Extended the default hook to support fbx (motionbuilder), max (3dsmax) and hrx(hiero) files.
+* Added support for versions. A right click menu now also appears on version records. If these records have an associated tank publish, this publish is opened in its associated application.
+
 # v0.1.4
 Added photoshop support to the default hook.
 
@@ -23,6 +30,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
