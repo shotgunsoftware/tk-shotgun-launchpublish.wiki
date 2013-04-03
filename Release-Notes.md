@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.6
+Now runs the tank folder creation prior to engine launch.
+
 # v0.1.5
 Added support for additional file formats in default hook. Added support for launching apps from a version record.
 
@@ -30,6 +33,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
