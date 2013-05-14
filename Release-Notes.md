@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.9
+Improved transfer of the context state when launching publishes.
+
+*Details:*
+* Now creates a task based context if possible
+* Uses new method interfaces in multi-launchapp, falls back to old ones if needed
+* Improved hook structure.
+
 # v0.1.8
 The default launch hook now stops the launch and errors if a launch app isn't installed for a known file extension.
 
@@ -39,6 +47,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
