@@ -1,4 +1,4 @@
-This app adds a "Open in Associated Application" action to the TankPublishedFile entity in Shotgun.
+This app adds a "Open in Associated Application" action to the Published File entity in Shotgun.
 This makes it easy to open up an already published file: Just navigate to that file, right click on 
 it and select the action.
 
