@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+**2017-Sep-01**
+
+Adds support for Software entity launchers.
+
 # v0.1.16
 Added support for multi launch app syntax, needed by the default config.
 
