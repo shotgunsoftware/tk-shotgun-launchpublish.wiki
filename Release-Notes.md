@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.3.1
 **2019-Nov-26**
 
-Adds support for launching files for the following engines: 3dsmaxplus, Houdini, Photoshop CC, and After Effects.
+Adds support for launching files for the following engines: tk-3dsmaxplus, tk-houdini, tk-photoshopcc, and tk-aftereffects.
 
 
 # v0.3.0
